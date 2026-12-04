@@ -1,5 +1,13 @@
 # Release verification
 
+## Ace OS 0.1.24 desktop update
+
+I tested the clean installation, graphical sign-in and signed upgrade from 0.1.23 on a disposable AMD64 VM. I verified 0.1.24 after reboot, switched accounts and returned to the first session. I also tested Mousepad from Ace Store through catalogue refresh, install, launch and removal, and verified a Recovery backup without changing the NTFS source.
+
+I signed the exact tested package on the Pi, then verified the public HTTPS signature, index and package bytes. A separate APT client offered 0.1.24. On an existing install, open Ace Updates and choose **Check Ace channel**, then **Install Ace update**.
+
+[VM results and offline installer artefact](https://github.com/AceMedia/ace-os/actions/runs/47319298549)
+
 ## Ace OS 0.1.23 desktop update
 
 I tested a clean install and graphical sign-in in a disposable AMD64 VM, then used the signed channel to move from 0.1.22 to 0.1.23. The installed version persisted after reboot. I signed in to a second local account and returned to the first session.
