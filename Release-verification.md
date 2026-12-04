@@ -1,5 +1,11 @@
 # Release verification
 
+## Ace OS 0.1.23 desktop update
+
+I tested a clean install and graphical sign-in in a disposable AMD64 VM, then used the signed channel to move from 0.1.22 to 0.1.23. The installed version persisted after reboot. I signed in to a second local account and returned to the first session.
+
+The Pi signed the exact tested package. I verified the HTTPS archive signature, index and package bytes, then checked that a separate APT client offered 0.1.23. On an existing installation, open Ace Updates and choose **Check Ace channel**, then **Install Ace update**. [VM and signed-channel evidence](https://github.com/AceMedia/ace-os/actions/runs/47305882180)
+
 ## Ace OS 0.1.22
 
 I tested the exact build on disposable AMD64 VM disks. The guest started from the offline installer, completed a fresh install and signed in graphically from the installed disk with the ISO detached. Ace Updates accepted the signed upgrade from 0.1.21 and kept 0.1.22 after reboot. The test also switched to a second account and returned to the original session.
