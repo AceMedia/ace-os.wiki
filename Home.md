@@ -18,3 +18,5 @@ Ace OS is a modular Linux desktop you can try from a USB drive. Start with Ace F
 - [Install and recover files](https://github.com/AceMedia/ace-os/blob/main/docs/install-and-recovery-targets.md)
 - [Update an installed system](https://github.com/AceMedia/ace-os/blob/main/docs/signed-updates.md)
 - [Build, test and contribute](https://github.com/AceMedia/ace-os/blob/main/CONTRIBUTING.md)
+
+[Read the release verification results](Release-verification)
