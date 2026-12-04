@@ -1,5 +1,11 @@
 # Release verification
 
+## Ace OS 0.1.25 desktop update
+
+I verified the desktop upgrade from 0.1.24, graphical sign-in, account switching, Recovery, and Mousepad install, launch and removal in the AMD64 VM. The VM installed IGA Preview 30 through the signed channel and opened a page from its desktop entry. I signed the exact packages on the Pi and verified that APT offers both over HTTPS.
+
+[VM run](https://github.com/AceMedia/ace-os/actions/runs/47433030725) · [Surface testing checklist](https://github.com/AceMedia/ace-os/blob/main/docs/surface-preparation.md#test-an-existing-installation)
+
 ## Ace OS 0.1.24 desktop update
 
 I tested the clean installation, graphical sign-in and signed upgrade from 0.1.23 on a disposable AMD64 VM. I verified 0.1.24 after reboot, switched accounts and returned to the first session. I also tested Mousepad from Ace Store through catalogue refresh, install, launch and removal, and verified a Recovery backup without changing the NTFS source.
